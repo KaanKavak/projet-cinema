@@ -7,8 +7,8 @@ async function afficherFilm() {
 
     for (let i = 0; i < films.length; i++) {
 
-        const resultat = await rechercherFilm(films[i]);
-        const film = resultat.Search[0];
+        const resultat = await rechercherFilm(films[i]); // Récupère les résultats de l'API pour ce film.
+        const film = resultat.Search[0]; // Récupère le premier film trouvé.
 
         const carteFilm = document.createElement("div");
         const imageFilms = document.createElement("img");
