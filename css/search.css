@@ -1,0 +1,15 @@
+h1{
+    text-align: center;
+}
+
+.barreRecherche{
+    display: flex;
+    justify-content: center;
+}
+
+#emplacementFilms{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-top: 100px;
+}
