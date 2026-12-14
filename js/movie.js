@@ -6,8 +6,9 @@ const resumeFilm = document.getElementById("resumeFilm")
 const genreFilm = document.getElementById("genreFilm")
 const acteursFilm = document.getElementById("acteursFilm")
 
-const idFilm = new URLSearchParams(window.location.search).get("id");
-
+const rechercheURL = window.location.search;
+const parametresURL = new URLSearchParams(rechercheURL);
+const idFilm = parametresURL.get("id");
 const resultat = await rechercherFilmID(idFilm)
 
 titreFilm.textContent = resultat.Title
